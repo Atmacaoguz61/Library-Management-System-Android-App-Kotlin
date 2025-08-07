@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="@drawable/gradient_background">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Kitap Alma Ekranı"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="24dp" />
+
+    <EditText
+        android:id="@+id/editTextStudentId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:hint="Öğrenci ID"
+        android:inputType="number"
+        android:textColor="#000000"
+        android:textColorHint="#555555"
+        android:backgroundTint="#FFFFFF" />
+
+    <EditText
+        android:id="@+id/editTextBookId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Kitap ID"
+        android:inputType="number"
+        android:layout_marginBottom="16dp"
+        android:textColor="#000000"
+        android:textColorHint="#555555"
+        android:backgroundTint="#FFFFFF" />
+
+    <Button
+        android:id="@+id/buttonBorrow"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Kitabı Al"
+        android:textStyle="bold"
+        android:backgroundTint="#0D47A1"
+        android:textColor="#FFFFFF" />
+</LinearLayout>

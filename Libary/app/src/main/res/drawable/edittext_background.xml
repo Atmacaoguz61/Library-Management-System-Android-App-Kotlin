@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#00000000" /> <!-- Şeffaf arka plan -->
+            <corners android:radius="16dp" /> <!-- Daha yumuşak köşeler -->
+            <stroke
+                android:width="1.5dp"
+                android:color="#6680FF" /> <!-- Hafif mavi-gri kenarlık -->
+        </shape>
+    </item>
+
+</selector>
